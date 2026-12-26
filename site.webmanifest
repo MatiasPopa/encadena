@@ -1,0 +1,15 @@
+{
+  "name": "BlocTop – Free Online 3D Climbing Game",
+  "short_name": "BlocTop",
+  "description": "A free 3D climbing game in your browser. Control every move, manage your stamina and race against the clock.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#14161c",
+  "theme_color": "#14161c",
+  "icons": [
+    { "src": "icon-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
