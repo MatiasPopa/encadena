@@ -4391,7 +4391,7 @@ void main() {
       <div class="m-niveles" style="--i:3" id="mNiveles"></div>
       <div class="m-rot" style="--i:4"><span>${X(`m.modo`)}</span><span class="m-der">${X(`m.cadaModo`)}</span></div>
       <div class="m-modos" style="--i:5" id="mModos"></div>
-      <div class="m-cta" style="--i:6"><i class="m-rayas"></i><button class="b b-cta" data-accion="escalar"><span>${X(`m.escalar`)}</span></button></div>
+      <div class="m-cta" style="--i:6"><button class="b b-cta" data-accion="escalar"><span>${X(`m.escalar`)}</span></button></div>
       <div class="m-sec" style="--i:7">
         <button class="b" data-abre="ayuda"><span>${X(`m.como`)}</span></button>
         <button class="b" data-abre="records"><span>${X(`m.records`)}</span></button>
@@ -4418,7 +4418,7 @@ void main() {
           </div>
           <div class="m-colores" id="mColores"></div>
         </div>
-        <div class="m-cta"><i class="m-rayas"></i><button class="b b-cta" data-accion="atras"><span>${X(`m.listo`)}</span></button></div>
+        <div class="m-cta"><button class="b b-cta" data-accion="atras"><span>${X(`m.listo`)}</span></button></div>
       </div>
     </section>
 
@@ -4429,7 +4429,7 @@ void main() {
       <div class="m-rot m-rot-rec"><span id="mRecNombre"></span><span class="m-der" id="mRecPie"></span><div class="m-estilos-ops m-vista" id="mVista" hidden><button class="m-estilo" data-vista="mundo">${X(`m.mundo`)}</button><button class="m-estilo" data-vista="tuyos">${X(`m.tuyos`)}</button></div></div>
       <ol class="m-lista" id="mLista"></ol>
       <div class="m-tu" id="mTu"></div>
-      <div class="m-cta"><i class="m-rayas"></i><button class="b b-cta" data-accion="escalarRecords"><span>${X(`m.escalarEsta`)}</span></button></div>
+      <div class="m-cta"><button class="b b-cta" data-accion="escalarRecords"><span>${X(`m.escalarEsta`)}</span></button></div>
     </section>
 
     <section class="m-hoja" data-hoja="ayuda">
@@ -4465,7 +4465,7 @@ void main() {
           <li><i style="background:#ffd43b" class="gra"></i>${X(`ay.p.top`)}</li>
         </ul>
       </div>
-      <div class="m-cta"><i class="m-rayas"></i><button class="b b-cta" data-accion="atras"><span>${X(`m.listo`)}</span></button></div>
+      <div class="m-cta"><button class="b b-cta" data-accion="atras"><span>${X(`m.listo`)}</span></button></div>
     </section>
 
     <section class="m-hoja" data-hoja="ajustes">
@@ -4477,7 +4477,7 @@ void main() {
           <label class="m-pais-campo" id="mPaisFila" hidden><span id="mPaisTxt"></span><select id="mPais" aria-label="${X(`m.tuPaisRanking`)}">${o6()}</select></label>
         </div>
       </div>
-      <div class="m-cta"><i class="m-rayas"></i><button class="b b-cta" data-accion="guardarNick"><span>${X(`m.guardar`)}</span></button></div>
+      <div class="m-cta"><button class="b b-cta" data-accion="guardarNick"><span>${X(`m.guardar`)}</span></button></div>
       <p class="m-pie-lista" id="mNickPie"></p>
       <div class="m-filas">
         <button class="m-fila" data-accion="temblor"><span>${X(`tecla.t`)}</span><b id="mTemblor"></b></button>
