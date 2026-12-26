@@ -1,0 +1,28 @@
+BlocTop
+© 2026 BlocTop. Todos los derechos reservados. / All rights reserved. / Tous droits réservés.
+
+ES. Este juego es una obra original protegida por la ley de propiedad intelectual. No es código abierto.
+Nadie puede copiarlo, volver a publicarlo, alojarlo en otro sitio, enseñarlo dentro de otra página,
+modificarlo, venderlo ni usar su código, su personaje, sus vías, sus dibujos, su logo, sus sonidos o sus
+textos para hacer otro juego, sin permiso por escrito. El nombre «BlocTop», su logo y su escalador
+identifican a este juego y no se pueden usar para otro producto. Sí se puede jugar en https://bloctop.com
+y compartir enlaces, vídeos y capturas. Condiciones completas: https://bloctop.com/privacy.html#es
+
+EN. This game is an original work protected by copyright. It is not open source. No one may copy it,
+republish it, host it elsewhere, show it inside another page, modify it, sell it, or use its code,
+character, routes, art, logo, sounds or texts to make another game, without written permission. The name
+"BlocTop", its logo and its climber identify this game and may not be used for another product. You may
+play it at https://bloctop.com and share links, videos and screenshots. Full terms:
+https://bloctop.com/privacy.html#en
+
+FR. Ce jeu est une œuvre originale protégée par le droit d'auteur. Il n'est pas open source. Personne ne
+peut le copier, le republier, l'héberger ailleurs, l'afficher dans une autre page, le modifier, le vendre,
+ni utiliser son code, son personnage, ses voies, ses visuels, son logo, ses sons ou ses textes pour faire
+un autre jeu, sans autorisation écrite. Le nom « BlocTop », son logo et son grimpeur identifient ce jeu et
+ne peuvent pas servir à un autre produit. Tu peux y jouer sur https://bloctop.com et partager des liens,
+des vidéos et des captures. Conditions complètes : https://bloctop.com/privacy.html#fr
+
+Partes de terceros, con su propia licencia / Third-party parts, under their own licences:
+  three.js (MIT) · flag-icons (MIT, banderas/LICENCIA.txt)
+
+Copias, permisos / Copies, permissions: contact@bloctop.com
